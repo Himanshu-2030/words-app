@@ -4,11 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Words — Daily Affirmations & Motivational Quotes</title>
-  <meta name="description" content="Daily affirmations, motivational quotes, and interactive home screen widgets. Built for focus and clarity.">
+  <meta name="description" content="Minimalist daily affirmations, motivational quotes, and interactive Android home screen widgets. 100% offline and private.">
   <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="ambient-glow" aria-hidden="true"></div>
 
   <header>
     <div class="container nav">
@@ -17,53 +21,149 @@
         <span>Words</span>
       </a>
       <div class="nav-links">
+        <a href="#features">Features</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a href="https://play.google.com/store/apps/details?id=com.auren.words&pcampaignid=web_share" class="nav-cta">Download</a>
       </div>
     </div>
   </header>
 
-  <main class="container hero">
-    <div class="badge">✨ Android Home Screen Widgets & Affirmations</div>
-    <h1>Wisdom and focus,<br>right where you look.</h1>
-    <p class="subtitle">
-      Transform your mindset with Words — minimal, impactful daily motivation with live interactive home screen widgets, ambient screen saver, and complete offline privacy.
-    </p>
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="pill-badge hero-animate delay-1">
+        <span class="pill-dot"></span>
+        <span>Available on Google Play</span>
+      </div>
 
-    <div class="cta-group">
-      <a href="https://play.google.com/store/apps/details?id=com.auren.words" class="btn">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-.95L3 21.236V2.764l.001-.001c.045-.373.26-.708.608-.949zM15.207 13.414l2.457 2.457-11.45 6.467 8.993-8.924zm0-2.828L6.214 1.662l11.45 6.467-2.457 2.457zm1.414 1.414l3.772 2.128a1.5 1.5 0 0 0 0-2.614l-3.772-2.128 1.414 1.307-1.414 1.307z"/>
-        </svg>
-        Get it on Google Play
+      <h1 class="hero-animate delay-2">Wisdom and focus,<br>right where you look.</h1>
+
+      <p class="subtitle hero-animate delay-3">
+        A calm, minimalist daily quote experience with live 2×2, 4×2, and 4×4 Android home screen widgets, curated typography, and complete offline privacy.
+      </p>
+
+      <div class="cta-group hero-animate delay-4">
+        <a href="https://play.google.com/store/apps/details?id=com.auren.words&pcampaignid=web_share" class="btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.609 1.814L13.792 12 3.61 22.186a1.99 1.99 0 0 1-.61-.95L3 21.236V2.764l.001-.001c.045-.373.26-.708.608-.949zM15.207 13.414l2.457 2.457-11.45 6.467 8.993-8.924zm0-2.828L6.214 1.662l11.45 6.467-2.457 2.457zm1.414 1.414l3.772 2.128a1.5 1.5 0 0 0 0-2.614l-3.772-2.128 1.414 1.307-1.414 1.307z"/>
+          </svg>
+          Get it on Google Play
+        </a>
+        <a href="#features" class="btn btn-secondary">Explore Features</a>
+      </div>
+    </section>
+
+    <!-- Interactive Live Preview -->
+    <section class="showcase reveal">
+      <div class="showcase-controls" role="tablist" aria-label="Preview theme selector">
+        <button class="theme-chip active" data-theme="obsidian" data-font="editorial">Obsidian</button>
+        <button class="theme-chip" data-theme="forest" data-font="clean">Misty Pine</button>
+        <button class="theme-chip" data-theme="dusk" data-font="hand">Handwritten</button>
+      </div>
+
+      <div class="device-stage">
+        <div id="previewCard" class="interactive-card theme-obsidian" title="Click to view next quote">
+          <p id="previewQuote" class="quote-text font-editorial">
+            “Consistency is unglamorous and undefeated.”
+          </p>
+          <div class="watermark-pill">
+            <span class="watermark-badge">Words</span>
+            <span>@wordsofficialapp</span>
+          </div>
+        </div>
+        <span class="tap-hint">Tap the card to cycle quotes &amp; preview styles</span>
+      </div>
+    </section>
+
+    <!-- Bento Features -->
+    <section id="features">
+      <div class="section-header reveal">
+        <h2>Designed for calm clarity.</h2>
+        <p>Every detail is stripped back so the words stay front and center.</p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card reveal">
+          <div>
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="18" height="7" rx="1.5"/>
+              </svg>
+            </div>
+            <h3 class="bento-title">Adaptive Home Widgets</h3>
+            <p class="bento-desc">
+              Pin Small, Medium, or Large widgets directly to your Android home screen—automatically styled with your active photo theme and font.
+            </p>
+          </div>
+          <div class="widget-sizes-row">
+            <span class="widget-size-pill">2 × 2 Small</span>
+            <span class="widget-size-pill">4 × 2 Medium</span>
+            <span class="widget-size-pill">4 × 4 Large</span>
+          </div>
+        </div>
+
+        <div class="bento-card reveal">
+          <div>
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="4 7 4 4 20 4 20 7"/>
+                <line x1="9" y1="20" x2="15" y2="20"/>
+                <line x1="12" y1="4" x2="12" y2="20"/>
+              </svg>
+            </div>
+            <h3 class="bento-title">Editorial Typography &amp; Themes</h3>
+            <p class="bento-desc">
+              Pair expressive fonts like Livvic, Caveat, and Big Caslon with curated portrait photography and Light or Dark appearance modes.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-card reveal">
+          <div>
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"/>
+                <circle cx="6" cy="12" r="3"/>
+                <circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+            </div>
+            <h3 class="bento-title">Instant Story &amp; Wallpaper Share</h3>
+            <p class="bento-desc">
+              Export 9:16 quote cards directly to Instagram Stories, Reels, Direct, WhatsApp Status, or apply as your Home &amp; Lock Screen wallpaper in one tap.
+            </p>
+          </div>
+        </div>
+
+        <div class="bento-card reveal">
+          <div>
+            <div class="bento-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </div>
+            <h3 class="bento-title">100% Offline &amp; Private</h3>
+            <p class="bento-desc">
+              Zero accounts, zero ads, and zero tracking. Your favorites, topics, and personalization stay completely on your device.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing-cta reveal">
+      <h2>Start your day with intention.</h2>
+      <p>Free to download on Android. No sign-up required.</p>
+      <a href="https://play.google.com/store/apps/details?id=com.auren.words&pcampaignid=web_share" class="btn">
+        Download Words on Google Play
       </a>
-      <a href="privacy.html" class="btn btn-secondary">Privacy Policy</a>
-    </div>
-
-    <!-- Live Preview Card -->
-    <div class="mockup-card">
-      <p class="mockup-quote">“You don't need motivation to begin. You need a first move small enough to be embarrassing.”</p>
-      <span class="mockup-author">— Daily Wisdom</span>
-    </div>
-
-    <!-- Features Section -->
-    <div class="features">
-      <div class="feature-card">
-        <div class="feature-icon">📱</div>
-        <div class="feature-title">Interactive Widgets</div>
-        <div class="feature-desc">Place beautiful customizable widgets on your Android home screen. One-tap favorites and native sharing directly from the widget.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🎨</div>
-        <div class="feature-title">Curated Typography</div>
-        <div class="feature-desc">Choose from 10 bundled aesthetic typography styles paired with OLED-friendly dark and light themes.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔒</div>
-        <div class="feature-title">100% Offline & Private</div>
-        <div class="feature-desc">No accounts, no tracking, and no cloud surveillance. All your favorites and preferences stay on your personal device.</div>
-      </div>
-    </div>
+    </section>
   </main>
 
   <footer>
@@ -71,11 +171,61 @@
       <div class="footer-links">
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
-        <a href="mailto:support@auren.app">Support</a>
+        <a href="https://www.instagram.com/wordsofficialapp/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:auren.meet@gmail.com">Support</a>
       </div>
       <p class="copyright">© 2026 Words by Auren. All rights reserved.</p>
     </div>
   </footer>
 
+  <script>
+    // Smooth scroll-reveal observer
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Interactive quote & theme preview
+    const quotes = [
+      '“Consistency is unglamorous and undefeated.”',
+      '“Do it badly, do it daily, then improve it.”',
+      '“Tough days don’t ask for your permission. They ask for your next step.”',
+      '“Quiet focus compounds louder than noise.”'
+    ];
+    let qIdx = 0;
+
+    const previewCard = document.getElementById('previewCard');
+    const previewQuote = document.getElementById('previewQuote');
+    const chips = document.querySelectorAll('.theme-chip');
+
+    previewCard.addEventListener('click', () => {
+      previewQuote.classList.add('switching');
+      setTimeout(() => {
+        qIdx = (qIdx + 1) % quotes.length;
+        previewQuote.textContent = quotes[qIdx];
+        previewQuote.classList.remove('switching');
+      }, 220);
+    });
+
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        chips.forEach((c) => c.classList.remove('active'));
+        chip.classList.add('active');
+
+        const theme = chip.dataset.theme;
+        const font = chip.dataset.font;
+        previewCard.className = 'interactive-card theme-' + theme;
+        previewQuote.className = 'quote-text font-' + (font === 'clean' ? 'clean' : font);
+      });
+    });
+  </script>
 </body>
 </html>
